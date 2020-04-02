@@ -47,7 +47,7 @@ Mureks oli andmete sisestamine ning kuidas seda kõige effektiivsemalt teha. Alg
 Töö lõpptulemusega oleme üsna rahul, arvestades kui hilja alustasime oma projektiga. Arendamist vajaks andmete sisestamine, et saaks isiku infot ja toidu infot eraldi sisestada ning ka sisestada nimetusi mitme sõnaliselt soovi korral. Võiks lisada ka valiku tegevuste juurde lisamiseks tegevuste valikulisti.  
 
 **Programmi testimine:**  
-  
+Testimine erinevate andmetega ning saadud tulemuste kontrollimine käsitsi või internetis olevate kalkulaatoritega
 
 
 
