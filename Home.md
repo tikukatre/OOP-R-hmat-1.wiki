@@ -24,7 +24,8 @@ Klass Naine: Klass Isiku alamklass, konstruktor väärtustab Isiku klassist saad
 
 Klass Toit: Klass toidust, väärtustab konstruktoriga privaatsed isikuväljad nagu toit(ehk siis mida söödi), kogus(kui palju söödi) ning kalorite sisaldus 100g toidu kohta. Klassis on olemas get ja set meetodid. Klassis on meetod, mis arvutab välja kui palju saadi kaloreid sellest toidukogusest.
 
-Peaklass: 
+Peaklass: Kasutajalt sisendite küsimine JOptionsPane meetodite abil. Toidu loomine ja tema andmete kuvamine. Isikute loomine vastavalt soole ja isendimeetodite kasutamine. Meetod tegevusKulutabToidu, mis võrdleb tegevuse tegemisel kulutatud kalorid toidust saadud kaloritega.
+
   
 **Projekti protsess:**
 * Idee välja mõtlemine
