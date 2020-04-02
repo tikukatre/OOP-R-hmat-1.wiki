@@ -31,7 +31,7 @@ Peaklass:
 
 **Rühmaliikmete panus:**
 * Katre: Teema uurimine ja valemite leidmine (~3h)  
- Isiku, mees ja naine klasside skelettide loomine
+Isiku, mees ja naine klasside skelettide loomine. Isiku klassi abstraktsete meetodi BMR ja isendimeetodidte kehamassiindeks, tegevuseSuvalineSoovitus, soovitus, kaloritekulu loomine. Klassides Mees ja Naine BMR meetodi ülekatmine. Peaklassi meetodi tegevusKulutabToidu loomine ja andmete siestamiste seadistamine (~8h)
 * Liisa:  
 
 **Tegemise mured:**
