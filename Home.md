@@ -10,7 +10,7 @@ Praguses olukorras on eriti oluline, et inimesed hoolitseksid endiselt enda eest
 
 Programmi jooksutades ilmub ekraanile aken, kus on kirjas juhend andmete sisestamiseks.
 
-**Klassid** 
+**Klassid:** 
  
 Klass Isik: Klass isiku loomiseks, väärtustab konstruktoriga privaatsed isendiväljad nagu isiku nimi, vanus, pikkus, kehakaal ja aktiivsus. Klassis on olemas get ja set meetodid. Klassis on meetodid, mis ei olene isiku soost. Isendimeetodiks on kehamassiindeks ja abstraktne meetod BMR, põhilise ainevahetuse kiiruse leidmiseks.
 
@@ -22,9 +22,22 @@ Klass Toit: Klass toidust, väärtustab konstruktoriga privaatsed isikuväljad n
 
 Peaklass: 
   
-**Projekti protsess**
+**Projekti protsess:**
 * Idee välja mõtlemine
 * Erinevate tervislikku toitumise ja treeningute lehekülgede uurimine ja valemite otsimine. 
 * Programmi kirjutamine
 * Vigade parandamine
-* Programmi kasutajasõbralikumaks muutmine
+* Programmi kasutajasõbralikumaks muutmine  
+
+**Rühmaliikmete panus:**
+* Katre: Teema uurimine ja valemite leidmine (~3h)  
+ Isiku, mees ja naine klasside skelettide loomine
+* Liisa:  
+
+**Tegemise mured:**
+
+**Programmi testimine:**  
+  
+
+
+
