@@ -36,7 +36,8 @@ Peaklass:
 **Rühmaliikmete panus:**
 * Katre: Teema uurimine ja valemite leidmine (~3h)  
 Isiku, mees ja naine klasside skelettide loomine. Isiku klassi abstraktsete meetodi BMR ja isendimeetodidte kehamassiindeks, tegevuseSuvalineSoovitus, soovitus, kaloritekulu loomine. Klassides Mees ja Naine BMR meetodi ülekatmine. Peaklassi meetodi tegevusKulutabToidu loomine ja andmete siestamiste seadistamine (~8h)
-* Liisa:  
+* Liisa: 
+Teema uurimine, projekti nõudmistega tutvumine. Klasside täiendamine, klassi Toit loomine. Klassides Mees ja Naine toString ja vajaminevad kalorid ülekatmine, isendimeetodite loomine, peaklassi täiendamine, töö ülevaatamine. (~9h)
 
 **Tegemise mured:**  
 Mureks oli andmete sisestamine ning kuidas seda kõige effektiivsemalt teha. Algselt oli plaanis kasutada argumente käsurealt, kuid siis tekkis mure, et me ei saa kuvada käivitamise alguses kasutajale sisestamisjuhendit, sest andmed peavad juba käivitamisel sisestatud olema. Leidsime, et rühmatöö juhendis pakutud JOptionPane  meetodid lahendasid selle mure. Nüüd olid mureks ainult, see et me polnud  tuttavad JOptionPane klassiga. Mure oli ka, et kas kõik valemid on õiged ja ega me midagi sassi ei ajanud kuskil.
